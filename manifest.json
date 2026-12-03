@@ -1,11 +1,11 @@
 
 {
-  "id": "/nguyenbaviet_Tieudoan2_sudoan7/",
-  "name": "Phòng Hồ Chí Minh - Tiểu đoàn 2",
-  "short_name": "Tiểu đoàn 2",
-  "description": "Ứng dụng Phòng Hồ Chí Minh - Tiểu đoàn 2",
-  "start_url": "/nguyenbaviet_Tieudoan2_sudoan7/",
-  "scope": "/nguyenbaviet_Tieudoan2_sudoan7/",
+  "id": "/TranAnhTuan_Sudoan324_Quankhu4/",
+  "name": "TranAnhTuan_Sudoan324_Quankhu4",
+  "short_name": "TranAnhTuan_Sudoan324_Quankhu4",
+  "description": "TranAnhTuan_Sudoan324_Quankhu4",
+  "start_url": "/TranAnhTuan_Sudoan324_Quankhu4/",
+  "scope": "/TranAnhTuan_Sudoan324_Quankhu4/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
