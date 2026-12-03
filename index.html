@@ -3411,6 +3411,65 @@ aside.sidebar nav.topnav a b {
     }
 }
 
+
+/* KHẮC PHỤC BANNER 8 Ô CHỨC NĂNG TRÊN ĐIỆN THOẠI */
+@media (max-width:700px) {
+
+    .quick-circles {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 10px 6px !important;
+        margin: 10px 10px 14px !important;
+        padding: 0 !important;
+    }
+
+    /* Khôi phục ảnh banner riêng cho từng ô */
+    .quick-circles .circle-link:nth-of-type(1) {
+        background: url("./quick-banner-1.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(2) {
+        background: url("./quick-banner-2.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(3) {
+        background: url("./quick-banner-3.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(4) {
+        background: url("./quick-banner-4.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(5) {
+        background: url("./quick-banner-5.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(6) {
+        background: url("./quick-banner-6.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(7) {
+        background: url("./quick-banner-7.webp") center / 100% 100% no-repeat !important;
+    }
+    .quick-circles .circle-link:nth-of-type(8) {
+        background: url("./quick-banner-8.webp") center / 100% 100% no-repeat !important;
+    }
+
+    /* Giữ nguyên hình vuông và không để lớp khác che ảnh */
+    .quick-circles .circle-link {
+        position: relative !important;
+        aspect-ratio: 1 / 1 !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
+        border: 0 !important;
+        padding: 0 !important;
+        background-color: #075b42 !important;
+    }
+
+    .quick-circles .circle-icon {
+        display: none !important;
+    }
+
+    .quick-circles .circle-label {
+        z-index: 3 !important;
+        color: #fff8d8 !important;
+        text-shadow: 0 1px 3px #003b27, 0 2px 4px #003b27 !important;
+    }
+}
 </style></style>
 </head>
 
