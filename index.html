@@ -3470,6 +3470,78 @@ aside.sidebar nav.topnav a b {
         text-shadow: 0 1px 3px #003b27, 0 2px 4px #003b27 !important;
     }
 }
+
+/* KHẮC PHỤC ẢNH BANNER 8 Ô CHỨC NĂNG TRÊN ĐIỆN THOẠI */
+@media (max-width:700px) {
+
+    /* Giữ bố cục 4 ô x 2 hàng */
+    .quick-circles {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 10px 7px !important;
+    }
+
+    /* Giữ ảnh banner làm nền đầy đủ trong từng ô */
+    .quick-circles .circle-link {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 0 !important;
+        aspect-ratio: 1.05 / 1 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        border: 0 !important;
+        border-radius: 13px !important;
+        background-color: transparent !important;
+        background-repeat: no-repeat !important;
+        background-position: center !important;
+        background-size: 100% 100% !important;
+        box-shadow: 0 3px 9px rgba(0,0,0,.25) !important;
+    }
+
+    /* Ẩn vòng tròn màu đang che hình minh họa trong banner */
+    .quick-circles .circle-icon {
+        display: none !important;
+    }
+
+    /* Đưa chữ xuống dải nhãn phía dưới */
+    .quick-circles .circle-label {
+        position: absolute !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        left: 6% !important;
+        right: 6% !important;
+        bottom: 5% !important;
+        top: auto !important;
+        width: 88% !important;
+        max-width: 88% !important;
+        padding: 2px !important;
+        background: transparent !important;
+        color: #fff8d8 !important;
+        font-size: 10px !important;
+        font-weight: 900 !important;
+        line-height: 1.08 !important;
+        text-align: center !important;
+        text-shadow: 0 1px 3px #003b27, 0 2px 4px #000 !important;
+        z-index: 5 !important;
+    }
+
+    .quick-circles .hero-emblem {
+        display: none !important;
+    }
+}
+
+@media (max-width:390px) {
+    .quick-circles {
+        gap: 8px 5px !important;
+    }
+
+    .quick-circles .circle-label {
+        font-size: 9px !important;
+    }
+}
 </style></style>
 </head>
 
